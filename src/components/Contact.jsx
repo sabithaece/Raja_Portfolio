@@ -19,11 +19,11 @@ export default function Contact() {
     },
     {
       type: 'Email',
-      value: '7krajapradhap@gmail.com',
+      value: '7rajapradhap@gmail.com',
       sub: 'Send a direct inquiry anytime',
       icon: <FaEnvelope className="text-xl" />,
       actionLabel: 'Copy',
-      action: () => handleCopy('7krajapradhap@gmail.com', 'Email')
+      action: () => handleCopy('7rajapradhap@gmail.com', 'Email')
     },
     {
       type: 'Phone',

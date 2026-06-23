@@ -38,13 +38,13 @@ const galleryItems = [
     img: '/gallery_college2.jpg',
     desc: '',
   },
-  {
-    id: 6,
-    title: '',
-    category: 'College Training',
-    img: '/gallery_college3.jpg',
-    desc: '',
-  },
+  // {
+  //   id: 6,
+  //   title: '',
+  //   category: 'College Training',
+  //   img: '/gallery_college3.jpg',
+  //   desc: '',
+  // },
   {
     id: 7,
     title: '',
